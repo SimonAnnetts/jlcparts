@@ -14,7 +14,7 @@ setuptools.setup(
     description="Better view of JLC PCB parts",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/RoboticsBrno/JLCPCB-Parts",
+    url="https://github.com/SimonAnnetts/jlcparts",
     packages=setuptools.find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",

@@ -1,7 +1,7 @@
 name: "Update component database"
 on:
   push:
-    branches: deploy-fixes
+    branches: sa-dev
   schedule:
     - cron: '0 5 * * *'
   workflow_dispatch:
@@ -44,7 +44,7 @@ jobs:
     name: "Deploy"
     runs-on: ubuntu-22.04
     needs: build_and_update
-    if: github.ref == 'refs/heads/deploy-fixes'
+    if: github.ref == 'refs/heads/sa-dev'
     permissions:
       contents: write
     steps:

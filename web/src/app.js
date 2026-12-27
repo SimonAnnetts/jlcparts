@@ -32,7 +32,7 @@ function Header(props) {
           Parametric search for components offered by <a href="https://jlcpcb.com" className="underline text-blue-600">JLC PCB</a> SMD assembly service.
         </p>
         <p>
-          Read more at project's <a className="underline text-blue-500 hover:text-blue-800" href="https://github.com/yaqwsx/jlcparts">GitHub page</a>.
+          Read more at project's <a className="underline text-blue-500 hover:text-blue-800" href="https://github.com/SimonAnnetts/jlcparts">GitHub page</a>.
         </p>
       </div>
     </div>
@@ -158,7 +158,7 @@ function UploadDatabase({ onUpload }) {
         <p className="inline-block w-full md:w-1/2 py-2">
             Use old database files downloaded from here: 
             <a
-                href="https://github.com/dougy83/jlcparts/deployments"
+                href="https://github.com/SimonAnnetts/jlcparts/deployments"
                 className="text-blue-700 hover:text-blue-900 underline font-semibold"
                 target="_blank"
                 rel="noopener noreferrer"

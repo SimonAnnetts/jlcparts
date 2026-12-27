@@ -13,7 +13,7 @@ This forked repo was meant as a test site for the enhancements.
 
 ## How To Use It?
 
-This enhanced version: [https://dougy83.github.io/jlcparts/](https://dougy83.github.io/jlcparts/)
+This enhanced version: [https://simonannetts.github.io/jlcparts/](https://simonannetts.github.io/jlcparts/)
 
 Jaqwsx's original version: [https://yaqwsx.github.io/jlcparts/](https://yaqwsx.github.io/jlcparts/)
 
